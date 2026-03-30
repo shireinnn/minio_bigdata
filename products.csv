@@ -1,0 +1,10 @@
+product_id,product_name,category,price,stock
+1,Tablet Samsung Galaxy Tab,Elektronik,5000000,12
+2,Smartwatch Xiaomi,Elektronik,1200000,30
+3,Bluetooth Speaker JBL,Elektronik,900000,25
+4,Lampu LED Smart,Smart Home,200000,50
+5,CCTV Indoor WiFi,Smart Home,600000,20
+6,Tas Gunung 40L,Outdoor,350000,40
+7,Matras Camping,Outdoor,150000,60
+8,Blender Portable,Dapur,300000,35
+9,Rice Cooker Mini,Dapur,400000,25
